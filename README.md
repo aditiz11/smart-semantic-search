@@ -100,6 +100,14 @@ The automated tests use fake model and index components to test the search logic
 
 The model generates 384-dimensional sentence embeddings and is loaded locally.
 
+## Screenshots
+
+### Semantic Search in Action
+![Semantic Search Results](screenshots/semantic-search.png)
+
+### Automated Tests
+![Pytest Results](screenshots/test-results.png)
+
 ## Limitations
 
 - Uses a small predefined document collection.
